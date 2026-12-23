@@ -1,0 +1,20 @@
+[package]
+name = "mamimi_jxl"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+name = "mamimi_jxl"
+crate-type = ["cdylib"]
+
+[dependencies]
+jxl-oxide = "=0.12.6"
+jni = "0.21.1"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
+panic = "unwind"

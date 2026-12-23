@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Original camera/aperture motif: cream body, burnt-orange lens, charcoal iris, sage indicator -->
+    <path
+        android:fillColor="#EFE3CC"
+        android:pathData="M30,38 L41,38 L45,31 L63,31 L67,38 L78,38 C81.5,38 84,40.5 84,44 L84,74 C84,77.5 81.5,80 78,80 L30,80 C26.5,80 24,77.5 24,74 L24,44 C24,40.5 26.5,38 30,38 Z" />
+    <path
+        android:fillColor="#D9773A"
+        android:pathData="M37,58 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0 z" />
+    <path
+        android:fillColor="#12110F"
+        android:pathData="M43,58 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0 z" />
+    <path
+        android:fillColor="#EFE3CC"
+        android:pathData="M50,58 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 z" />
+    <path
+        android:fillColor="#7B8C6F"
+        android:pathData="M71,45 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0 z" />
+</vector>
